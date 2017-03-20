@@ -1,14 +1,14 @@
-### ## Discente: Yuri Gonçalves da Silveira  
-### ##   
-### ## Curso: Analise e Desenvolvimento de Sistemas
-### ##   
-### ## E-mail: yuriinternacional86@gmail.com
-### ##   
-### ## Endereço: Rua Gonçalves Chaves, 602 - Centro - Pelotas
-### ##   
-### ## CEP: 96015-560
-### ##   
-### ## Fone(s): (53) 99114-8383
+### Discente: Yuri Gonçalves da Silveira  
+###   
+### Curso: Analise e Desenvolvimento de Sistemas
+###   
+### E-mail: yuriinternacional86@gmail.com
+###   
+### Endereço: Rua Gonçalves Chaves, 602 - Centro - Pelotas
+###   
+### CEP: 96015-560
+###   
+### Fone(s): (53) 99114-8383
 
 
 # MOTIVAÇÃO/JUSTIFICATIVA

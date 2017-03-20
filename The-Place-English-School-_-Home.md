@@ -45,6 +45,8 @@ Como objetivos específicos podemos definir:
 
 ### LEVANTAMENTO DE REQUISITOS
 
+<br />
+
 <p> Requisitos funcionais: </p>
 
 * Efetuar a matrícula.
@@ -57,6 +59,8 @@ Como objetivos específicos podemos definir:
 * Emitir relatório financeiro (mensal).
 * Emitir relatório de aluno por turma.
 * Emitir nota fiscal.
+
+<br />
 
 <p> Requisitos não funcionais: </p>
 

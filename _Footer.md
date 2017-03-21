@@ -1,4 +1,4 @@
-_TCC - 2017_
+_The Place English School - Faculdade de Tecnologia Senac Pelotas (TCC-2017)_
 <p align="center"> Yuri Gonçalves da Silveira </p> 
 <p align="center">Curso: Analise e Desenvolvimento de Sistemas</p> 
 <p align="center">E-mail: yuriinternacional86@gmail.com</p> 
